@@ -1,0 +1,227 @@
+[
+  {
+    "id": "contra",
+    "title": "Contra",
+    "system": "NES",
+    "core": "nes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/NES/Contra%20%28USA%29.nes",
+    "cover": "covers/contra.png",
+    "description": "Run-and-gun action"
+  },
+  {
+    "id": "donkey-kong-classics",
+    "title": "Donkey Kong Classics",
+    "system": "NES",
+    "core": "nes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/NES/Donkey%20Kong%20Classics%20%28USA%2C%20Europe%29.nes",
+    "cover": "covers/donkey-kong-classics.png",
+    "description": "Arcade platforming"
+  },
+  {
+    "id": "dr-mario",
+    "title": "Dr. Mario",
+    "system": "NES",
+    "core": "nes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/NES/Dr.%20Mario%20%28Japan%2C%20USA%29.nes",
+    "cover": "covers/dr-mario.png",
+    "description": "Puzzle"
+  },
+  {
+    "id": "zelda",
+    "title": "The Legend of Zelda",
+    "system": "NES",
+    "core": "nes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/NES/Legend%20of%20Zelda%2C%20The%20%28USA%29.nes",
+    "cover": "covers/zelda.png",
+    "description": "Action adventure"
+  },
+  {
+    "id": "mega-man",
+    "title": "Mega Man",
+    "system": "NES",
+    "core": "nes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/NES/Mega%20Man%20%28USA%29.nes",
+    "cover": "covers/mega-man.png",
+    "description": "Action platformer"
+  },
+  {
+    "id": "mega-man-2",
+    "title": "Mega Man 2",
+    "system": "NES",
+    "core": "nes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/NES/Mega%20Man%202%20%28USA%29.nes",
+    "cover": "covers/mega-man-2.png",
+    "description": "Action platformer"
+  },
+  {
+    "id": "punch-out",
+    "title": "Mike Tyson's Punch-Out!!",
+    "system": "NES",
+    "core": "nes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/NES/Mike%20Tyson%27s%20Punch-Out%21%21%20%28Japan%2C%20USA%29.nes",
+    "cover": "covers/punch-out.png",
+    "description": "Boxing"
+  },
+  {
+    "id": "mario-triple",
+    "title": "Super Mario Bros. + Duck Hunt + World Class Track Meet",
+    "system": "NES",
+    "core": "nes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/NES/Super%20Mario%20Bros.%20%2B%20Duck%20Hunt%20%2B%20World%20Class%20Track%20Meet%20%28USA%29.nes",
+    "cover": "covers/mario-triple.png",
+    "description": "Three-game cartridge"
+  },
+  {
+    "id": "mario-2",
+    "title": "Super Mario Bros. 2",
+    "system": "NES",
+    "core": "nes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/NES/Super%20Mario%20Bros.%202%20%28USA%29.nes",
+    "cover": "covers/mario-2.png",
+    "description": "Platformer"
+  },
+  {
+    "id": "mario-3",
+    "title": "Super Mario Bros. 3",
+    "system": "NES",
+    "core": "nes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/NES/Super%20Mario%20Bros.%203%20%28USA%29.nes",
+    "cover": "covers/mario-3.png",
+    "description": "Platformer"
+  },
+  {
+    "id": "mario-64",
+    "title": "Super Mario 64",
+    "system": "Nintendo 64",
+    "core": "n64",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/N64/Super%20Mario%2064.v64",
+    "cover": "covers/mario-64.png",
+    "description": "3D platformer"
+  },
+  {
+    "id": "zelda-64",
+    "title": "The Legend of Zelda: Ocarina of Time",
+    "system": "Nintendo 64",
+    "core": "n64",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/N64/Zelda%2064.v64",
+    "cover": "covers/zelda-64.png",
+    "description": "Action adventure"
+  },
+  {
+    "id": "kirby-super-star",
+    "title": "Kirby Super Star",
+    "system": "SNES",
+    "core": "snes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/Snes%20-%20Copy/Kirby%20Super%20Star%20%28U%29.smc",
+    "cover": "covers/kirby-super-star.png",
+    "description": "Action platformer"
+  },
+  {
+    "id": "kirby-avalanche",
+    "title": "Kirby's Avalanche",
+    "system": "SNES",
+    "core": "snes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/Snes%20-%20Copy/Kirby%27s%20Avalanche%20%28U%29.smc",
+    "cover": "covers/kirby-avalanche.png",
+    "description": "Puzzle"
+  },
+  {
+    "id": "kirby-dream-course",
+    "title": "Kirby's Dream Course",
+    "system": "SNES",
+    "core": "snes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/Snes%20-%20Copy/Kirby%27s%20Dream%20Course%20%28U%29.smc",
+    "cover": "covers/kirby-dream-course.png",
+    "description": "Golf puzzle"
+  },
+  {
+    "id": "kirby-dream-land-3",
+    "title": "Kirby's Dream Land 3",
+    "system": "SNES",
+    "core": "snes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/Snes%20-%20Copy/Kirby%27s%20Dream%20Land%203%20%28U%29.smc",
+    "cover": "covers/kirby-dream-land-3.png",
+    "description": "Platformer"
+  },
+  {
+    "id": "zelda-link-to-past",
+    "title": "The Legend of Zelda: A Link to the Past",
+    "system": "SNES",
+    "core": "snes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/Snes%20-%20Copy/Legend%20of%20Zelda%2C%20The%20-%20A%20Link%20to%20the%20Past%20%28U%29.smc",
+    "cover": "covers/zelda-link-to-past.png",
+    "description": "Action adventure"
+  },
+  {
+    "id": "mortal-kombat",
+    "title": "Mortal Kombat",
+    "system": "SNES",
+    "core": "snes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/Snes%20-%20Copy/Mortal%20Kombat%20%28U%29.smc",
+    "cover": "covers/mortal-kombat.png",
+    "description": "Fighting"
+  },
+  {
+    "id": "mortal-kombat-3",
+    "title": "Mortal Kombat 3",
+    "system": "SNES",
+    "core": "snes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/Snes%20-%20Copy/Mortal%20Kombat%203%20%28U%29.smc",
+    "cover": "covers/mortal-kombat-3.png",
+    "description": "Fighting"
+  },
+  {
+    "id": "mortal-kombat-2",
+    "title": "Mortal Kombat II",
+    "system": "SNES",
+    "core": "snes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/Snes%20-%20Copy/Mortal%20Kombat%20II%20%28U%29%20%28V1.1%29.smc",
+    "cover": "covers/mortal-kombat-2.png",
+    "description": "Fighting"
+  },
+  {
+    "id": "simcity-2000",
+    "title": "SimCity 2000",
+    "system": "SNES",
+    "core": "snes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/Snes%20-%20Copy/Sim%20City%202000%20%28U%29.smc",
+    "cover": "covers/simcity-2000.png",
+    "description": "City building"
+  },
+  {
+    "id": "mario-all-stars-world",
+    "title": "Super Mario All-Stars + Super Mario World",
+    "system": "SNES",
+    "core": "snes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/Snes%20-%20Copy/Super%20Mario%20All%20Stars%20%26%20World%20%28U%29.smc",
+    "cover": "covers/mario-all-stars-world.png",
+    "description": "Platformer collection"
+  },
+  {
+    "id": "mario-all-stars",
+    "title": "Super Mario All-Stars",
+    "system": "SNES",
+    "core": "snes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/Snes%20-%20Copy/Super%20Mario%20All%20Stars%20%28U%29.smc",
+    "cover": "covers/mario-all-stars.png",
+    "description": "Platformer collection"
+  },
+  {
+    "id": "mario-kart",
+    "title": "Super Mario Kart",
+    "system": "SNES",
+    "core": "snes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/Snes%20-%20Copy/Super%20Mario%20Kart%20%28U%29.smc",
+    "cover": "covers/mario-kart.png",
+    "description": "Racing"
+  },
+  {
+    "id": "wolfenstein-3d",
+    "title": "Wolfenstein 3D",
+    "system": "SNES",
+    "core": "snes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/Snes%20-%20Copy/Wolfenstein%203D%20%28U%29.smc",
+    "cover": "covers/wolfenstein-3d.png",
+    "description": "First-person action"
+  }
+]

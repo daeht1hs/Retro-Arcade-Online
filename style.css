@@ -41,3 +41,6 @@ body{background:#0d0d10}
 .cover-fallback{color:#ff303866}
 .system-tag{background:#100c0de8}
 @media(max-width:560px){.cover{height:160px;padding:8px}}
+
+/* Compact cards without genre subtitles. */
+.card-info{gap:12px}.card-info h3{margin:0;line-height:1.4}.play-button{margin-top:auto}

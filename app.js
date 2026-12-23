@@ -10,7 +10,7 @@ async function init() {
     if (!response.ok) throw new Error("Could not read games.json");
     games = await response.json();
     if (!Array.isArray(games)) throw new Error("games.json must contain a list");
-    const preferred = ["NES", "SNES", "Nintendo 64"];
+    const preferred = ["NES", "SNES", "Nintendo 64", "Sega Mega Drive", "Game Boy Color", "Game Boy Advance"];
     const systems = [...new Set(games.map(g => g.system).filter(Boolean))].sort((a,b) => (preferred.indexOf(a) < 0 ? 99 : preferred.indexOf(a)) - (preferred.indexOf(b) < 0 ? 99 : preferred.indexOf(b)) || a.localeCompare(b));
     systems.forEach(system => {
       const option = document.createElement("option");
@@ -58,10 +58,9 @@ function render() {
     cover.append(tag);
     const info = document.createElement("div"); info.className = "card-info";
     const title = document.createElement("h3"); title.textContent = game.title || "Untitled game";
-    const desc = document.createElement("p"); desc.textContent = game.description || "Ready to play.";
     const play = document.createElement("button"); play.className = "play-button"; play.textContent = "▶  PLAY GAME";
     play.addEventListener("click", () => playGame(game));
-    info.append(title, desc, play); card.append(cover, info); grid.append(card);
+    info.append(title, play); card.append(cover, info); grid.append(card);
   });
 }
 

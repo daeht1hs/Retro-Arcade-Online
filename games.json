@@ -223,5 +223,585 @@
     "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/Snes%20-%20Copy/Wolfenstein%203D%20%28U%29.smc",
     "cover": "covers/wolfenstein-3d.png",
     "description": "First-person action"
+  },
+  {
+    "id": "alex-kidd",
+    "title": "Alex Kidd in the Enchanted Castle",
+    "system": "Sega Mega Drive",
+    "core": "segaMD",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/MD/Alex%20Kidd%20in%20the%20Enchanted%20Castle.7z",
+    "cover": "covers/alex-kidd.png",
+    "description": "Platformer"
+  },
+  {
+    "id": "batman-forever",
+    "title": "Batman Forever",
+    "system": "Sega Mega Drive",
+    "core": "segaMD",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/MD/Batman%20Forever.7z",
+    "cover": "covers/batman-forever.png",
+    "description": "Action"
+  },
+  {
+    "id": "batman-returns",
+    "title": "Batman Returns",
+    "system": "Sega Mega Drive",
+    "core": "segaMD",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/MD/Batman%20Returns.7z",
+    "cover": "covers/batman-returns.png",
+    "description": "Action platformer"
+  },
+  {
+    "id": "duke-nukem-3d",
+    "title": "Duke Nukem 3D",
+    "system": "Sega Mega Drive",
+    "core": "segaMD",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/MD/Duke%20Nukem%203D.7z",
+    "cover": "covers/duke-nukem-3d.png",
+    "description": "First-person action"
+  },
+  {
+    "id": "ghouls-n-ghosts",
+    "title": "Ghouls 'n Ghosts",
+    "system": "Sega Mega Drive",
+    "core": "segaMD",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/MD/Ghouls%20%27N%20Ghosts.7z",
+    "cover": "covers/ghouls-n-ghosts.png",
+    "description": "Action platformer"
+  },
+  {
+    "id": "golden-axe-2",
+    "title": "Golden Axe II",
+    "system": "Sega Mega Drive",
+    "core": "segaMD",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/MD/Golden%20Axe%20II.7z",
+    "cover": "covers/golden-axe-2.png",
+    "description": "Beat ’em up"
+  },
+  {
+    "id": "golden-axe-3",
+    "title": "Golden Axe III",
+    "system": "Sega Mega Drive",
+    "core": "segaMD",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/MD/Golden%20Axe%20III.7z",
+    "cover": "covers/golden-axe-3.png",
+    "description": "Beat ’em up"
+  },
+  {
+    "id": "golden-axe",
+    "title": "Golden Axe",
+    "system": "Sega Mega Drive",
+    "core": "segaMD",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/MD/Golden%20Axe.7z",
+    "cover": "covers/golden-axe.png",
+    "description": "Beat ’em up"
+  },
+  {
+    "id": "home-alone-2",
+    "title": "Home Alone 2: Lost in New York",
+    "system": "Sega Mega Drive",
+    "core": "segaMD",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/MD/Home%20Alone%202%20-%20Lost%20in%20New%20York.7z",
+    "cover": "covers/home-alone-2.png",
+    "description": "Action"
+  },
+  {
+    "id": "home-alone",
+    "title": "Home Alone",
+    "system": "Sega Mega Drive",
+    "core": "segaMD",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/MD/Home%20Alone.7z",
+    "cover": "covers/home-alone.png",
+    "description": "Action"
+  },
+  {
+    "id": "mortal-kombat-3-md",
+    "title": "Mortal Kombat 3",
+    "system": "Sega Mega Drive",
+    "core": "segaMD",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/MD/Mortal%20Kombat%203.7z",
+    "cover": "covers/mortal-kombat-3-md.png",
+    "description": "Fighting"
+  },
+  {
+    "id": "mortal-kombat-2-md",
+    "title": "Mortal Kombat II",
+    "system": "Sega Mega Drive",
+    "core": "segaMD",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/MD/Mortal%20Kombat%20II.7z",
+    "cover": "covers/mortal-kombat-2-md.png",
+    "description": "Fighting"
+  },
+  {
+    "id": "mortal-kombat-md",
+    "title": "Mortal Kombat",
+    "system": "Sega Mega Drive",
+    "core": "segaMD",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/MD/Mortal%20Kombat.7z",
+    "cover": "covers/mortal-kombat-md.png",
+    "description": "Fighting"
+  },
+  {
+    "id": "sonic-3d-blast",
+    "title": "Sonic 3D Blast",
+    "system": "Sega Mega Drive",
+    "core": "segaMD",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/MD/Sonic%203D%20Blast.7z",
+    "cover": "covers/sonic-3d-blast.png",
+    "description": "Platformer"
+  },
+  {
+    "id": "sonic-spinball",
+    "title": "Sonic Spinball",
+    "system": "Sega Mega Drive",
+    "core": "segaMD",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/MD/Sonic%20Spinball.7z",
+    "cover": "covers/sonic-spinball.png",
+    "description": "Pinball"
+  },
+  {
+    "id": "sonic-2",
+    "title": "Sonic the Hedgehog 2",
+    "system": "Sega Mega Drive",
+    "core": "segaMD",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/MD/Sonic%20The%20Hedgehog%202.7z",
+    "cover": "covers/sonic-2.png",
+    "description": "Platformer"
+  },
+  {
+    "id": "spider-man-animated",
+    "title": "Spider-Man: The Animated Series",
+    "system": "Sega Mega Drive",
+    "core": "segaMD",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/MD/Spider-Man%20-%20The%20Animated%20Series.7z",
+    "cover": "covers/spider-man-animated.png",
+    "description": "Action platformer"
+  },
+  {
+    "id": "streets-of-rage-2",
+    "title": "Streets of Rage 2",
+    "system": "Sega Mega Drive",
+    "core": "segaMD",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/MD/Streets%20of%20Rage%202.7z",
+    "cover": "covers/streets-of-rage-2.png",
+    "description": "Beat ’em up"
+  },
+  {
+    "id": "streets-of-rage-3",
+    "title": "Streets of Rage 3",
+    "system": "Sega Mega Drive",
+    "core": "segaMD",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/MD/Streets%20of%20Rage%203.7z",
+    "cover": "covers/streets-of-rage-3.png",
+    "description": "Beat ’em up"
+  },
+  {
+    "id": "streets-of-rage",
+    "title": "Streets of Rage",
+    "system": "Sega Mega Drive",
+    "core": "segaMD",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/MD/Streets%20of%20Rage.7z",
+    "cover": "covers/streets-of-rage.png",
+    "description": "Beat ’em up"
+  },
+  {
+    "id": "battletoads",
+    "title": "Battletoads",
+    "system": "NES",
+    "core": "nes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/MORE%20NES/Battletoads%20%28USA%29.nes",
+    "cover": "covers/battletoads.png"
+  },
+  {
+    "id": "bomberman",
+    "title": "Bomberman",
+    "system": "NES",
+    "core": "nes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/MORE%20NES/Bomberman%20%28USA%29.nes",
+    "cover": "covers/bomberman.png"
+  },
+  {
+    "id": "bomberman-2",
+    "title": "Bomberman II",
+    "system": "NES",
+    "core": "nes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/MORE%20NES/Bomberman%20II%20%28USA%29.nes",
+    "cover": "covers/bomberman-2.png"
+  },
+  {
+    "id": "castlevania",
+    "title": "Castlevania",
+    "system": "NES",
+    "core": "nes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/MORE%20NES/Castlevania%20%28USA%29.nes",
+    "cover": "covers/castlevania.png"
+  },
+  {
+    "id": "castlevania-2",
+    "title": "Castlevania II: Simon's Quest",
+    "system": "NES",
+    "core": "nes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/MORE%20NES/Castlevania%20II%20-%20Simon%27s%20Quest%20%28USA%29.nes",
+    "cover": "covers/castlevania-2.png"
+  },
+  {
+    "id": "castlevania-3",
+    "title": "Castlevania III: Dracula's Curse",
+    "system": "NES",
+    "core": "nes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/MORE%20NES/Castlevania%20III%20-%20Dracula%27s%20Curse%20%28USA%29.nes",
+    "cover": "covers/castlevania-3.png"
+  },
+  {
+    "id": "excitebike",
+    "title": "Excitebike",
+    "system": "NES",
+    "core": "nes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/MORE%20NES/Excitebike%20%28Japan%2C%20USA%29.nes",
+    "cover": "covers/excitebike.png"
+  },
+  {
+    "id": "mega-man-3",
+    "title": "Mega Man 3",
+    "system": "NES",
+    "core": "nes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/MORE%20NES/Mega%20Man%203%20%28USA%29.nes",
+    "cover": "covers/mega-man-3.png"
+  },
+  {
+    "id": "mega-man-4",
+    "title": "Mega Man 4",
+    "system": "NES",
+    "core": "nes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/MORE%20NES/Mega%20Man%204%20%28USA%29.nes",
+    "cover": "covers/mega-man-4.png"
+  },
+  {
+    "id": "mega-man-5",
+    "title": "Mega Man 5",
+    "system": "NES",
+    "core": "nes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/MORE%20NES/Mega%20Man%205%20%28USA%29.nes",
+    "cover": "covers/mega-man-5.png"
+  },
+  {
+    "id": "mega-man-6",
+    "title": "Mega Man 6",
+    "system": "NES",
+    "core": "nes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/MORE%20NES/Mega%20Man%206%20%28USA%29.nes",
+    "cover": "covers/mega-man-6.png"
+  },
+  {
+    "id": "metroid",
+    "title": "Metroid",
+    "system": "NES",
+    "core": "nes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/MORE%20NES/Metroid%20%28USA%29.nes",
+    "cover": "covers/metroid.png"
+  },
+  {
+    "id": "mission-impossible",
+    "title": "Mission: Impossible",
+    "system": "NES",
+    "core": "nes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/MORE%20NES/Mission%20Impossible%20%28USA%29.nes",
+    "cover": "covers/mission-impossible.png"
+  },
+  {
+    "id": "pac-man",
+    "title": "Pac-Man",
+    "system": "NES",
+    "core": "nes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/MORE%20NES/Pac-Man%20%28USA%29%20%28Namco%29.nes",
+    "cover": "covers/pac-man.png"
+  },
+  {
+    "id": "tetris-nes",
+    "title": "Tetris",
+    "system": "NES",
+    "core": "nes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/MORE%20NES/Tetris%20%28USA%29.nes",
+    "cover": "covers/tetris-nes.png"
+  },
+  {
+    "id": "zelda-2",
+    "title": "Zelda II: The Adventure of Link",
+    "system": "NES",
+    "core": "nes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/MORE%20NES/Zelda%20II%20-%20The%20Adventure%20of%20Link%20%28USA%29.nes",
+    "cover": "covers/zelda-2.png"
+  },
+  {
+    "id": "donkey-kong-country",
+    "title": "Donkey Kong Country",
+    "system": "SNES",
+    "core": "snes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/SNES/Donkey%20Kong%20Country%20%28U%29%20%28V1.2%29.smc",
+    "cover": "covers/donkey-kong-country.png"
+  },
+  {
+    "id": "donkey-kong-country-2",
+    "title": "Donkey Kong Country 2: Diddy's Kong Quest",
+    "system": "SNES",
+    "core": "snes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/SNES/Donkey%20Kong%20Country%202%20-%20Diddy%27s%20Kong%20Quest%20%28U%29%20%28V1.1%29.smc",
+    "cover": "covers/donkey-kong-country-2.png"
+  },
+  {
+    "id": "donkey-kong-country-3",
+    "title": "Donkey Kong Country 3: Dixie Kong's Double Trouble",
+    "system": "SNES",
+    "core": "snes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/SNES/Donkey%20Kong%20Country%203%20-%20Dixie%20Kong%27s%20Double%20Trouble%20%28U%29.smc",
+    "cover": "covers/donkey-kong-country-3.png"
+  },
+  {
+    "id": "doom-snes",
+    "title": "Doom",
+    "system": "SNES",
+    "core": "snes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/SNES/Doom%20%28U%29.smc",
+    "cover": "covers/doom-snes.png"
+  },
+  {
+    "id": "mega-man-7",
+    "title": "Mega Man 7",
+    "system": "SNES",
+    "core": "snes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/SNES/Mega%20Man%20VII%20%28U%29.smc",
+    "cover": "covers/mega-man-7.png"
+  },
+  {
+    "id": "mega-man-x",
+    "title": "Mega Man X",
+    "system": "SNES",
+    "core": "snes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/SNES/Mega%20Man%20X%20%28U%29%20%28V1.1%29.smc",
+    "cover": "covers/mega-man-x.png"
+  },
+  {
+    "id": "mega-man-x2",
+    "title": "Mega Man X2",
+    "system": "SNES",
+    "core": "snes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/SNES/Mega%20Man%20X%202%20%28U%29.smc",
+    "cover": "covers/mega-man-x2.png"
+  },
+  {
+    "id": "mega-man-x3",
+    "title": "Mega Man X3",
+    "system": "SNES",
+    "core": "snes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/SNES/Mega%20Man%20X%203%20%28U%29.smc",
+    "cover": "covers/mega-man-x3.png"
+  },
+  {
+    "id": "mega-man-soccer",
+    "title": "Mega Man's Soccer",
+    "system": "SNES",
+    "core": "snes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/SNES/Mega%20Man%27s%20Soccer%20%28U%29.smc",
+    "cover": "covers/mega-man-soccer.png"
+  },
+  {
+    "id": "ms-pac-man",
+    "title": "Ms. Pac-Man",
+    "system": "SNES",
+    "core": "snes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/SNES/Ms.%20Pac-Man%20%28U%29.smc",
+    "cover": "covers/ms-pac-man.png"
+  },
+  {
+    "id": "star-fox",
+    "title": "Star Fox",
+    "system": "SNES",
+    "core": "snes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/SNES/Star%20Fox%20%28U%29%20%28V1.2%29.smc",
+    "cover": "covers/star-fox.png"
+  },
+  {
+    "id": "super-mario-rpg",
+    "title": "Super Mario RPG: Legend of the Seven Stars",
+    "system": "SNES",
+    "core": "snes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/SNES/Super%20Mario%20RPG%20-%20Legend%20of%20the%20Seven%20Stars%20%28U%29.smc",
+    "cover": "covers/super-mario-rpg.png"
+  },
+  {
+    "id": "super-solitaire",
+    "title": "Super Solitaire",
+    "system": "SNES",
+    "core": "snes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/SNES/Super%20Solitaire%20%28U%29.smc",
+    "cover": "covers/super-solitaire.png"
+  },
+  {
+    "id": "tetris-dr-mario",
+    "title": "Tetris & Dr. Mario",
+    "system": "SNES",
+    "core": "snes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/SNES/Tetris%20%26%20Dr.%20Mario%20%28U%29.smc",
+    "cover": "covers/tetris-dr-mario.png"
+  },
+  {
+    "id": "yoshis-safari",
+    "title": "Yoshi's Safari",
+    "system": "SNES",
+    "core": "snes",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/SNES/Yoshi%27s%20Safari%20%28U%29.smc",
+    "cover": "covers/yoshis-safari.png"
+  },
+  {
+    "id": "tony-hawk-2-gba",
+    "title": "Tony Hawk's Pro Skater 2",
+    "system": "Game Boy Advance",
+    "core": "gba",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/GBA/0033%20-%20Tony%20Hawk%27s%20Pro%20Skater%202%20%28UE%29.gba",
+    "cover": "covers/tony-hawk-2-gba.png"
+  },
+  {
+    "id": "castlevania-circle-moon",
+    "title": "Castlevania: Circle of the Moon",
+    "system": "Game Boy Advance",
+    "core": "gba",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/GBA/0045%20-%20Castlevania%20-%20Circle%20of%20the%20Moon%20%28U%29.gba",
+    "cover": "covers/castlevania-circle-moon.png"
+  },
+  {
+    "id": "rayman-advance",
+    "title": "Rayman Advance",
+    "system": "Game Boy Advance",
+    "core": "gba",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/GBA/0046%20-%20Rayman%20Advance%20%28U%29%20%28M5%29.gba",
+    "cover": "covers/rayman-advance.png"
+  },
+  {
+    "id": "lego-island-2-gba",
+    "title": "LEGO Island 2: The Brickster's Revenge",
+    "system": "Game Boy Advance",
+    "core": "gba",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/GBA/0141%20-%20LEGO%20Island%202%20-%20The%20Brickster%27s%20Revenge%20%28E%29%20%28M8%29.gba",
+    "cover": "covers/lego-island-2-gba.png"
+  },
+  {
+    "id": "wario-land-4",
+    "title": "Wario Land 4",
+    "system": "Game Boy Advance",
+    "core": "gba",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/GBA/0169%20-%20Wario%20Land%204%20%28UE%29.gba",
+    "cover": "covers/wario-land-4.png"
+  },
+  {
+    "id": "pokemon-emerald",
+    "title": "Pokémon Emerald Version",
+    "system": "Game Boy Advance",
+    "core": "gba",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/GBA/Pokemon%20-%20Emerald%20Version%20%28U%29.gba",
+    "cover": "covers/pokemon-emerald.png"
+  },
+  {
+    "id": "pokemon-firered",
+    "title": "Pokémon FireRed Version",
+    "system": "Game Boy Advance",
+    "core": "gba",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/GBA/Pokemon%20-%20Fire%20Red%20Version%20%28U%29.gba",
+    "cover": "covers/pokemon-firered.png"
+  },
+  {
+    "id": "pokemon-ruby",
+    "title": "Pokémon Ruby Version",
+    "system": "Game Boy Advance",
+    "core": "gba",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/GBA/Pokemon%20-%20Ruby%20Version%20%28U%29%20%28v1.0%29.gba",
+    "cover": "covers/pokemon-ruby.png"
+  },
+  {
+    "id": "pokemon-sapphire",
+    "title": "Pokémon Sapphire Version",
+    "system": "Game Boy Advance",
+    "core": "gba",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/GBA/Pokemon%20-%20Sapphire%20Version%20%28U%29.gba",
+    "cover": "covers/pokemon-sapphire.png"
+  },
+  {
+    "id": "pokemon-leafgreen",
+    "title": "Pokémon LeafGreen Version",
+    "system": "Game Boy Advance",
+    "core": "gba",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/GBA/Pokemon%20Leaf%20Green.gba",
+    "cover": "covers/pokemon-leafgreen.png"
+  },
+  {
+    "id": "tetris-advance",
+    "title": "Tetris Advance",
+    "system": "Game Boy Advance",
+    "core": "gba",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/GBA/Tetris%20Advance%20%28J%29%20E.gba",
+    "cover": "covers/tetris-advance.png"
+  },
+  {
+    "id": "tetris-dx",
+    "title": "Tetris DX",
+    "system": "Game Boy Color",
+    "core": "gb",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/GBC/0002%20-%20tetris%20dx%20%28u%29%28eurasia%29.gbc",
+    "cover": "covers/tetris-dx.png"
+  },
+  {
+    "id": "zelda-links-awakening-dx",
+    "title": "The Legend of Zelda: Link's Awakening DX",
+    "system": "Game Boy Color",
+    "core": "gb",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/GBC/0012%20-%20zelda%20dx%20-%20links%20awakening%20%28u%29%28eurasia%29.gbc",
+    "cover": "covers/zelda-links-awakening-dx.png"
+  },
+  {
+    "id": "frogger-gbc",
+    "title": "Frogger",
+    "system": "Game Boy Color",
+    "core": "gb",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/GBC/0014%20-%20frogger%20%28e%29%28eurasia%29.gbc",
+    "cover": "covers/frogger-gbc.png"
+  },
+  {
+    "id": "mortal-kombat-4-gbc",
+    "title": "Mortal Kombat 4",
+    "system": "Game Boy Color",
+    "core": "gb",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/GBC/0023%20-%20mortal%20kombat%204%20%28u%29%28eurasia%29.gbc",
+    "cover": "covers/mortal-kombat-4-gbc.png"
+  },
+  {
+    "id": "wario-land-2-gbc",
+    "title": "Wario Land II",
+    "system": "Game Boy Color",
+    "core": "gb",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/GBC/0055%20-%20warioland%202%20%28u%29%28eurasia%29.gbc",
+    "cover": "covers/wario-land-2-gbc.png"
+  },
+  {
+    "id": "carmageddon-gbc",
+    "title": "Carmageddon",
+    "system": "Game Boy Color",
+    "core": "gb",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/GBC/0246%20-%20carmageddon%20%28g%29%28quasar%29.gbc",
+    "cover": "covers/carmageddon-gbc.png"
+  },
+  {
+    "id": "space-invaders-gbc",
+    "title": "Space Invaders",
+    "system": "Game Boy Color",
+    "core": "gb",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/GBC/0248%20-%20space%20invaders%20%28u%29%28menace%29.gbc",
+    "cover": "covers/space-invaders-gbc.png"
+  },
+  {
+    "id": "gta-gbc",
+    "title": "Grand Theft Auto",
+    "system": "Game Boy Color",
+    "core": "gb",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/GBC/0249%20-%20grand%20theft%20auto%20%28m05%29%28capital%29.gbc",
+    "cover": "covers/gta-gbc.png"
   }
 ]

@@ -803,5 +803,21 @@
     "core": "gb",
     "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/GBC/0249%20-%20grand%20theft%20auto%20%28m05%29%28capital%29.gbc",
     "cover": "covers/gta-gbc.png"
+  },
+  {
+    "id": "star-fox-64",
+    "title": "Star Fox 64",
+    "system": "Nintendo 64",
+    "core": "n64",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/N64/Starfox%2064.v64",
+    "cover": "covers/star-fox-64.png"
+  },
+  {
+    "id": "goldeneye-007",
+    "title": "GoldenEye 007",
+    "system": "Nintendo 64",
+    "core": "n64",
+    "file": "https://cebpmqhlqcvaqsodzuaq.supabase.co/storage/v1/object/public/game-roms/N64/Goldeneye.v64",
+    "cover": "covers/goldeneye-007.png"
   }
 ]

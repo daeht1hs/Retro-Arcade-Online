@@ -99,3 +99,6 @@ Wario Land II: https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_
 Carmageddon: https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/master/Named_Boxarts/Carmageddon%20-%20Carpocalypse%20Now%20%28Germany%29.png
 Space Invaders: https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/master/Named_Boxarts/Space%20Invaders%20%28USA%2C%20Europe%29%20%28GB%20Compatible%29.png
 Grand Theft Auto: https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy_Color/master/Named_Boxarts/Grand%20Theft%20Auto%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29%20%28GB%20Compatible%29.png
+
+Star Fox 64: https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/Star%20Fox%2064%20%28USA%29.png
+GoldenEye 007: https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Boxarts/GoldenEye%20007%20%28USA%29.png
